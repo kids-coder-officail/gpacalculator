@@ -1,0 +1,11 @@
+# GPA Calculator BD
+> Free GPA and CGPA calculator for students in Bangladesh. Supports SSC, HSC, and University grading scales.
+
+## Features
+- Calculate Semester GPA (GPA 5.00 and CGPA 4.00 scales)
+- Calculate Cumulative CGPA
+- Grade charts and point conversion
+- History saving (Local browser storage)
+
+## URLs
+- Homepage: https://gpacalculatorbd.fast-page.org/
